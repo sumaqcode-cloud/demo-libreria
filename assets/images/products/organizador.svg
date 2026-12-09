@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Organizador de escritorio de madera">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e3"/><stop offset="1" stop-color="#ece0c7"/></linearGradient>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#3b2a12" flood-opacity="0.2"/></filter></defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <ellipse cx="300" cy="352" rx="190" ry="16" fill="#3b2a12" opacity="0.1"/>
+  <g filter="url(#sh)">
+    <!-- top -->
+    <polygon points="170,210 430,210 470,258 210,258" fill="#c8965f"/>
+    <!-- front -->
+    <polygon points="210,258 470,258 470,330 210,330" fill="#a9743f"/>
+    <!-- side -->
+    <polygon points="170,210 210,258 210,330 170,286" fill="#8a5a33"/>
+    <!-- compartments -->
+    <polygon points="196,222 262,222 276,246 210,246" fill="#6f4a2a"/>
+    <polygon points="282,222 348,222 362,246 296,246" fill="#6f4a2a"/>
+    <polygon points="368,222 434,222 448,246 382,246" fill="#6f4a2a"/>
+    <!-- pencils/pens -->
+    <g stroke-linecap="round">
+      <line x1="228" y1="228" x2="214" y2="150" stroke="#8b0000" stroke-width="9"/>
+      <line x1="252" y1="228" x2="246" y2="140" stroke="#c9a227" stroke-width="9"/>
+      <line x1="300" y1="228" x2="292" y2="132" stroke="#1f4d3a" stroke-width="9"/>
+      <line x1="324" y1="228" x2="330" y2="148" stroke="#3c4a63" stroke-width="9"/>
+      <line x1="392" y1="228" x2="382" y2="142" stroke="#a8553a" stroke-width="9"/>
+      <line x1="414" y1="228" x2="424" y2="156" stroke="#6b7f5e" stroke-width="9"/>
+    </g>
+    <!-- front panel lines -->
+    <line x1="210" y1="294" x2="470" y2="294" stroke="#8a5a33" stroke-width="2" opacity="0.7"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="226" y="300" width="228" height="20" rx="3" fill="none"/>
+    <text x="340" y="313" text-anchor="middle" font-size="8" letter-spacing="2.5" fill="#f7e6cf">MADERA NATURAL</text>
+  </g>
+</svg>

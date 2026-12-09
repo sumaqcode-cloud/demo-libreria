@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Literatura y novelas">
+  <rect width="240" height="240" fill="#f7f1e3"/>
+  <g transform="translate(120 128)">
+    <rect x="-62" y="34" width="124" height="26" rx="4" fill="#8b0000"/>
+    <rect x="-54" y="8" width="112" height="26" rx="4" fill="#1f4d3a" transform="rotate(-4)"/>
+    <rect x="-46" y="-18" width="100" height="26" rx="4" fill="#c9a227" transform="rotate(4)"/>
+    <g fill="#f7f1e3" opacity="0.75">
+      <rect x="-40" y="42" width="52" height="3" rx="1.5"/>
+      <rect x="-34" y="16" width="46" height="3" rx="1.5"/>
+      <rect x="-28" y="-10" width="42" height="3" rx="1.5"/>
+    </g>
+    <path d="M34 -44 l4 9 10 1 -7 7 2 10 -9 -5 -9 5 2 -10 -7 -7 10 -1 Z" fill="#d4a373"/>
+  </g>
+</svg>

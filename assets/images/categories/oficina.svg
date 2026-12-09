@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Papelería y oficina">
+  <rect width="240" height="240" fill="#f7f1e3"/>
+  <g transform="translate(120 130)">
+    <path d="M-40 -42 h80 l8 90 a10 10 0 0 1 -10 11 h-76 a10 10 0 0 1 -10 -11 Z" fill="#1f4d3a"/>
+    <rect x="-40" y="-46" width="80" height="12" rx="4" fill="#163a2c"/>
+    <g stroke-linecap="round">
+      <line x1="-18" y1="-48" x2="-30" y2="-104" stroke="#8b0000" stroke-width="9"/>
+      <line x1="0" y1="-48" x2="0" y2="-114" stroke="#c9a227" stroke-width="9"/>
+      <line x1="18" y1="-48" x2="30" y2="-100" stroke="#3c4a63" stroke-width="9"/>
+    </g>
+    <g fill="none" stroke="#c9a227" stroke-width="4" stroke-linecap="round">
+      <path d="M52 34 a14 14 0 1 1 -6 24"/>
+      <path d="M46 58 a14 14 0 1 1 6 -24"/>
+    </g>
+  </g>
+</svg>

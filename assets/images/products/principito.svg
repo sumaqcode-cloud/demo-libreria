@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Portada de El Principito">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7f1e3"/><stop offset="1" stop-color="#ece4d2"/></linearGradient>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#3b2a12" flood-opacity="0.22"/></filter>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)"/>
+  <ellipse cx="300" cy="380" rx="150" ry="12" fill="#3b2a12" opacity="0.12"/>
+  <g filter="url(#sh)">
+    <rect x="180" y="26" width="240" height="348" rx="3" fill="#f2e3bd"/>
+    <rect x="180" y="26" width="16" height="348" rx="3" fill="#e2d0a6"/>
+    <circle cx="305" cy="132" r="34" fill="#e8b94b"/>
+    <ellipse cx="305" cy="140" rx="46" ry="10" fill="#d9a63a" opacity="0.5"/>
+    <path d="M305 106 a34 34 0 0 0 0 52 a28 28 0 0 1 0 -52" fill="#f2e3bd" opacity="0.25"/>
+    <g fill="#3c4a63">
+      <circle cx="250" cy="80" r="3"/><circle cx="356" cy="70" r="2.4"/><circle cx="370" cy="160" r="2.6"/>
+      <circle cx="238" cy="176" r="2.2"/><circle cx="300" cy="58" r="2.6"/>
+    </g>
+    <path d="M305 58 l3 7 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1 Z" fill="#e8b94b"/>
+    <text x="305" y="252" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="2" fill="#2f4057">EL PRINCIPITO</text>
+    <line x1="256" y1="268" x2="354" y2="268" stroke="#c9a227" stroke-width="1.5"/>
+    <text x="305" y="290" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8.5" letter-spacing="2.5" fill="#5c6b7a">ANTOINE DE SAINT-EXUPÉRY</text>
+    <text x="305" y="345" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10" font-style="italic" fill="#8a7a5c">Edición ilustrada</text>
+  </g>
+</svg>
