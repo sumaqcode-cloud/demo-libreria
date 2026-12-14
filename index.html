@@ -5,26 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Librería El Lector: Historias que inspiran. Libros, textos escolares y papelería.">
     <meta name="theme-color" content="#8b0000">
-    <meta name="robots" content="index, follow">
-    <title>LIBRERÍA EL LECTOR | Historias que inspiran</title>
-
-    <link rel="canonical" href="https://libreria-ellector.pe/">
-
-    <!-- Open Graph / redes sociales -->
+    <meta name="robots" content="noindex, nofollow">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Librería El Lector">
     <meta property="og:locale" content="es_PE">
+    <meta property="og:url" content="https://demo-libreria.sumaqcode-8e8.workers.dev/">
     <meta property="og:title" content="Librería El Lector | Historias que inspiran">
     <meta property="og:description" content="Libros, textos escolares, útiles y papelería fina en Arequipa. Consulta disponibilidad por WhatsApp.">
-    <meta property="og:url" content="https://libreria-ellector.pe/">
-    <meta property="og:image" content="https://libreria-ellector.pe/assets/images/og-cover.jpg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Librería El Lector, historias que inspiran">
+    <meta property="og:image" content="https://demo-libreria.sumaqcode-8e8.workers.dev/assets/og-share.jpg">
+    <meta property="og:image:width" content="640">
+    <meta property="og:image:height" content="400">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Librería El Lector | Historias que inspiran">
-    <meta name="twitter:description" content="Libros, textos escolares, útiles y papelería fina en Arequipa. Consulta disponibilidad por WhatsApp.">
-    <meta name="twitter:image" content="https://libreria-ellector.pe/assets/images/og-cover.jpg">
+    <title>LIBRERÍA EL LECTOR | Historias que inspiran</title>
+
+
+    <!-- Open Graph / redes sociales -->
 
     <script type="application/ld+json">
     {
@@ -74,6 +68,8 @@
     
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/ubicacion.css">
+    <style>.demo-credit{opacity:.85}.demo-credit a{text-decoration:underline;text-underline-offset:2px}</style>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -98,7 +94,7 @@
                 <a href="#promociones">Promociones</a>
                 <a href="#nosotros">Nosotros</a>
                 <a href="#contacto">Contacto</a>
-                <a class="nav-cta" data-whatsapp="order" href="#">Pedir por WhatsApp</a>
+                <a class="nav-cta" data-whatsapp="order" href="https://wa.me/51945625991" target="_blank" rel="noopener">Pedir por WhatsApp</a>
             </nav>
         </div>
     </header>
@@ -112,7 +108,7 @@
                     <p class="hero-copy">Desde novelas apasionantes hasta materiales escolares. Encuentra todo lo que necesitas para crecer y soñar.</p>
                     <div class="hero-actions">
                         <a href="#catalogo" class="button button-primary">Explorar Catálogo</a>
-                        <a href="#" class="button button-outline" data-whatsapp="general">Consulta rápida</a>
+                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-outline" data-whatsapp="general">Consulta rápida</a>
                     </div>
                 </div>
                 <div class="hero-image">
@@ -205,7 +201,25 @@
             </div>
         </section>
 
-        <section class="map-section"><div class="map-container" id="map-wrap"></div></section>
+        <section class="loc-section" id="ubicacion" aria-labelledby="ubicacion-title">
+            <div class="container loc-grid">
+                <div class="loc-info">
+                    <p class="eyebrow">Cómo llegar</p>
+                    <h2 id="ubicacion-title">Ven a hojear con calma</h2>
+                    <p class="loc-lead">Estamos en el centro histórico, a pasos de la Plaza de Armas.</p>
+                    <ul class="loc-list">
+                        <li><span class="loc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><strong>Dirección</strong><span data-config="address">Calle Mercaderes 210, Arequipa</span></div></li>
+                        <li><span class="loc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Horario</strong><span data-config="scheduleSummary">Lun - Sáb: 9:00 a.m. - 8:30 p.m.</span></div></li>
+                        <li><span class="loc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span><div><strong>Referencia</strong><span>A dos cuadras de la Plaza de Armas</span></div></li>
+                    </ul>
+                    <div class="loc-actions">
+                        <a class="button button-primary" data-map-link href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Mercaderes+210%2C+Arequipa%2C+Per%C3%BA" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+                        <a class="button button-outline" href="https://wa.me/51945625991?text=Hola%2C%20quiero%20saber%20c%C3%B3mo%20llegar%20a%20LIBRER%C3%8DA%20EL%20LECTOR" target="_blank" rel="noopener noreferrer">Escríbenos</a>
+                    </div>
+                </div>
+                <div class="loc-map" id="map-wrap"></div>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
@@ -225,7 +239,8 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <div class="container"><p>&copy; <span id="current-year"></span> <span data-config="businessName">Librería El Lector</span>. Todos los derechos reservados.</p></div>
+            <div class="container"><p>&copy; <span id="current-year"></span> <span data-config="businessName">Librería El Lector</span>. Negocio ficticio de demostración.</p>
+                <p class="demo-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20librer%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p></div>
         </div>
     </footer>
 
