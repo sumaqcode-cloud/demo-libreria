@@ -20,7 +20,7 @@ function renderCategories() {
     container.innerHTML = config.categories.map(cat => `
         <a href="#catalogo" class="category-card" data-filter="${cat.id}">
             <span class="category-img">
-                <img src="${cat.image}" alt="${cat.name}" decoding="async"
+                <img src="${cat.image}" alt="" decoding="async" loading="lazy"
                      onerror="this.onerror=null;this.src='${FALLBACK_IMG}'">
             </span>
             <h3>${cat.name}</h3>
@@ -34,6 +34,25 @@ function renderCategories() {
         setFilter(card.dataset.filter);
         document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
+}
+
+/* Portada de libro dibujada (diseño propio: no reproduce portadas reales) */
+const MOTIFS = {
+    sol: '<circle cx="50" cy="50" r="16" fill="none" stroke="currentColor" stroke-width="2"/><g stroke="currentColor" stroke-width="2">' + Array.from({ length: 12 }, (_, i) => `<line x1="50" y1="24" x2="50" y2="16" transform="rotate(${i * 30} 50 50)"/>`).join('') + '</g>',
+    rio: '<path d="M14 40q12-8 24 0t24 0 24 0M14 52q12-8 24 0t24 0 24 0M14 64q12-8 24 0t24 0 24 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>',
+    linea: '<rect x="26" y="26" width="48" height="48" fill="none" stroke="currentColor" stroke-width="2"/><path d="M26 74 74 26" stroke="#c0392b" stroke-width="3"/>',
+    mano: '<path d="M40 74V46a4 4 0 0 1 8 0v18V36a4 4 0 0 1 8 0v28V40a4 4 0 0 1 8 0v26l4-8a4 4 0 0 1 7 4l-9 16H40z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>',
+    estrella: '<path d="M50 22l7 17 18 1-14 11 5 18-16-10-16 10 5-18-14-11 18-1z" fill="currentColor"/><circle cx="72" cy="72" r="3" fill="currentColor"/><circle cx="24" cy="66" r="2" fill="currentColor"/>'
+};
+function bookCover(c) {
+    return `<div class="book" style="--b:${c.bg};--f:${c.fg}" role="img" aria-label="Portada de ${c.title}, de ${c.author}">
+        <div class="book-front">
+            <span class="book-author">${c.author}</span>
+            <svg class="book-motif" viewBox="0 0 100 100" aria-hidden="true">${MOTIFS[c.motif] || ''}</svg>
+            <strong class="book-title">${c.title}</strong>
+            ${c.sub ? `<span class="book-sub">${c.sub}</span>` : ''}
+        </div>
+    </div>`;
 }
 
 function renderProducts(filter) {
@@ -51,9 +70,9 @@ function renderProducts(filter) {
 
     container.innerHTML = filtered.map(prod => `
         <article class="product-card">
-            <div class="product-image">
-                <img src="${prod.image}" alt="${prod.name}" decoding="async"
-                     onerror="this.onerror=null;this.src='${FALLBACK_IMG}'">
+            <div class="product-image${prod.cover ? ' is-book' : ''}">
+                ${prod.cover ? bookCover(prod.cover) : `<img src="${prod.image}" alt="${prod.name}" decoding="async" loading="lazy"
+                     onerror="this.onerror=null;this.src='${FALLBACK_IMG}'">`}
             </div>
             <div class="product-body">
                 <span class="product-cat">${getCategoryName(prod.category)}</span>

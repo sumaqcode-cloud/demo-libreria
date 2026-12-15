@@ -78,3 +78,10 @@
     .business-name { font-size: 1.05rem; }
     .promo-footer .button { width: 100%; text-align: center; }
 }
+
+/* Secciones con foto: 2 columnas en celular (15/12/2026) */
+@media (max-width: 600px) {
+    .categories-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 12px; }
+    .category-card h3 { font-size: .98rem; padding: 12px 12px 14px; }
+    .category-card h3::after { display: none; }
+}

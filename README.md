@@ -9,10 +9,14 @@ Plantilla cálida, intelectual y acogedora diseñada para librerías, papelería
 - **Independiente:** Totalmente autogestionable desde `site-config.js`.
 
 ## 🖼️ Imágenes y precios
-Las ilustraciones del hero, "Nosotros", categorías, productos y promoción están en
-`assets/images/` como SVG (ligeras y nítidas). Para usar fotos reales, reemplaza el
-archivo y actualiza la ruta en `config/site-config.js`. Los precios de los productos
-también se editan ahí.
+Las fotografías reales del hero, "Nosotros", categorías, productos y promoción están en
+`assets/images/` (JPG y WebP optimizados). Para cambiarlas, reemplaza el archivo y
+actualiza la ruta en `config/site-config.js`. Los precios de los productos también se
+editan ahí.
+
+Las licencias y autores de las fotos están detallados en `creditos.html`, enlazado
+desde el pie de página. Las ilustraciones SVG originales de la plantilla se conservan
+como respaldo en las mismas carpetas.
 
 ---
 Diseñado por **Sumaq Code Studio**

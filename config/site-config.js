@@ -31,10 +31,10 @@ window.siteConfig = {
     footerText: 'Fomentando la lectura y la creatividad en cada hogar.',
 
     categories: [
-        { id: 'literatura', name: 'Literatura & Novelas', image: 'assets/images/categories/literatura.svg' },
-        { id: 'escolar', name: 'Útiles Escolares', image: 'assets/images/categories/escolar.svg' },
-        { id: 'oficina', name: 'Papelería & Oficina', image: 'assets/images/categories/oficina.svg' },
-        { id: 'infantil', name: 'Libros Infantiles', image: 'assets/images/categories/infantil.svg' }
+        { id: 'literatura', name: 'Literatura & Novelas', image: 'assets/images/categories/literatura.jpg' },
+        { id: 'escolar', name: 'Útiles Escolares', image: 'assets/images/categories/escolar.jpg' },
+        { id: 'oficina', name: 'Papelería & Oficina', image: 'assets/images/categories/oficina.webp' },
+        { id: 'infantil', name: 'Libros Infantiles', image: 'assets/images/categories/infantil.webp' }
     ],
 
     products: [
@@ -43,7 +43,7 @@ window.siteConfig = {
             category: 'literatura',
             description: 'Edición especial de colección. Tapa dura.',
             price: '45.00',
-            image: 'assets/images/products/cien-anos.svg',
+            cover: { title: 'Cien años de soledad', author: 'Gabriel García Márquez', bg: '#1f4a3a', fg: '#e9cf8a', motif: 'sol' },
             featured: true
         },
         {
@@ -51,7 +51,7 @@ window.siteConfig = {
             category: 'literatura',
             description: 'Novela emblemática de la literatura peruana. Edición de bolsillo.',
             price: '38.00',
-            image: 'assets/images/products/rios-profundos.svg',
+            cover: { title: 'Los ríos profundos', author: 'José María Arguedas', bg: '#9a3b26', fg: '#f6e6cf', motif: 'rio' },
             featured: true
         },
         {
@@ -59,7 +59,7 @@ window.siteConfig = {
             category: 'literatura',
             description: 'Obra fundamental de Vargas Llosa. Tapa blanda.',
             price: '46.00',
-            image: 'assets/images/products/ciudad-perros.svg',
+            cover: { title: 'La ciudad y los perros', author: 'Mario Vargas Llosa', bg: '#1d2a44', fg: '#e8e2d4', motif: 'linea' },
             featured: true
         },
         {
@@ -67,7 +67,7 @@ window.siteConfig = {
             category: 'literatura',
             description: 'Best seller sobre la historia de la humanidad. Tapa dura.',
             price: '52.00',
-            image: 'assets/images/products/sapiens.svg',
+            cover: { title: 'Sapiens', author: 'Yuval Noah Harari', sub: 'De animales a dioses', bg: '#efe6d2', fg: '#2b2420', motif: 'mano' },
             featured: false
         },
         {
@@ -75,7 +75,7 @@ window.siteConfig = {
             category: 'escolar',
             description: 'Cuadernos de 100 hojas a cuadros con espiral doble.',
             price: '16.00',
-            image: 'assets/images/products/cuadernos.svg',
+            image: 'assets/images/products/cuadernos.webp',
             featured: true
         },
         {
@@ -83,7 +83,7 @@ window.siteConfig = {
             category: 'infantil',
             description: 'Clásico inolvidable con hermosas ilustraciones en acuarela.',
             price: '24.00',
-            image: 'assets/images/products/principito.svg',
+            cover: { title: 'El principito', author: 'Antoine de Saint-Exupéry', sub: 'Edición ilustrada', bg: '#2b5d8a', fg: '#ffe08a', motif: 'estrella' },
             featured: true
         },
         {
@@ -91,7 +91,7 @@ window.siteConfig = {
             category: 'oficina',
             description: 'Plumones punta fina ideales para lettering y dibujo.',
             price: '26.00',
-            image: 'assets/images/products/plumones.svg',
+            image: 'assets/images/products/plumones.jpg',
             featured: false
         },
         {
@@ -99,7 +99,7 @@ window.siteConfig = {
             category: 'oficina',
             description: 'Diseño elegante y funcional para ordenar tu espacio.',
             price: '32.00',
-            image: 'assets/images/products/organizador.svg',
+            image: 'assets/images/products/organizador.jpg',
             featured: false
         }
     ],
@@ -108,7 +108,7 @@ window.siteConfig = {
         {
             title: 'Combo Regreso a Clases',
             description: 'Mochila + útiles básicos con 15% de descuento.',
-            image: 'assets/images/gallery/promo-escolar.svg',
+            image: 'assets/images/gallery/promo-escolar.webp',
             validUntil: 'Hasta agotar stock'
         }
     ],
