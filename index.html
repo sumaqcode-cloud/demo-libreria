@@ -64,11 +64,12 @@
     <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
     
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/ubicacion.css">
+    <link rel="stylesheet" href="css/portada.css">
     <style>.demo-credit{opacity:.85}.demo-credit a{text-decoration:underline;text-underline-offset:2px}</style>
 </head>
 <body>
@@ -101,30 +102,30 @@
 
     <main id="contenido">
         <section class="hero">
-            <div class="container hero-grid">
-                <div class="hero-content">
-                    <p class="eyebrow">Tu próximo libro te espera</p>
-                    <h1>Explora mundos y <em>aprende cosas nuevas.</em></h1>
-                    <p class="hero-copy">Desde novelas apasionantes hasta materiales escolares. Encuentra todo lo que necesitas para crecer y soñar.</p>
+            <picture class="hero-bg">
+                <source media="(max-width: 760px)" srcset="assets/images/hero/estante-escalera-900.webp">
+                <img src="assets/images/hero/estante-escalera.webp" alt="Pared de estantes llenos de libros con una escalera de madera" width="2000" height="1333" fetchpriority="high">
+            </picture>
+            <div class="container hero-inner">
+                <div class="marcapaginas">
+                    <h1>Hay un libro esperándote en Mercaderes.</h1>
+                    <p class="hero-copy">Novelas, libros escolares y útiles. Si no lo tenemos, te lo conseguimos.</p>
                     <div class="hero-actions">
-                        <a href="#catalogo" class="button button-primary">Explorar Catálogo</a>
-                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-outline" data-whatsapp="general">Consulta rápida</a>
+                        <a href="#catalogo" class="button marca-btn">Ver el catálogo</a>
+                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="marca-link" data-whatsapp="general">Preguntar por un libro</a>
                     </div>
-                </div>
-                <div class="hero-image">
-                    <img src="assets/images/hero/hero.jpg" alt="Estanterías llenas de libros en el interior de Librería El Lector" width="1280" height="855">
                 </div>
             </div>
         </section>
 
         <section class="quick-info">
             <div class="container quick-grid">
-                <div class="info-item"><span class="info-icon" aria-hidden="true">📚</span><div><small>Variedad</small><strong>Cientos de Títulos</strong></div></div>
-                <div class="info-item"><span class="info-icon">🕒</span><div><small>Horario</small><strong data-config="scheduleSummary">Lun - Sáb: 9 AM - 8:30 PM</strong></div></div>
+                <div class="info-item"><div><small>Variedad</small><strong>Cientos de Títulos</strong></div></div>
+                <div class="info-item"><div><small>Horario</small><strong data-config="scheduleSummary">Lun - Sáb: 9 AM - 8:30 PM</strong></div></div>
                 <a href="tel:+51945625991" class="info-item" data-phone-link>
-                    <span class="info-icon">📞</span><div><small>Llámanos</small><strong data-config="phoneDisplay">+51 945 625 991</strong></div>
+                    <div><small>Llámanos</small><strong data-config="phoneDisplay">+51 945 625 991</strong></div>
                 </a>
-                <div class="info-item"><span class="info-icon">📍</span><div><small>Ubicación</small><strong data-config="address">Calle Mercaderes 210</strong></div></div>
+                <div class="info-item"><div><small>Ubicación</small><strong data-config="address">Calle Mercaderes 210</strong></div></div>
             </div>
         </section>
 

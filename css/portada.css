@@ -1,0 +1,51 @@
+/* Portada: la pared de libros y un marcapáginas colgando con el título */
+h1, h2 { font-family: 'Young Serif', 'Crimson Text', Georgia, serif; font-weight: 400; letter-spacing: -.01em; }
+h1 em, h2 em { font-style: normal; color: inherit; }
+
+.hero {
+    position: relative;
+    padding: 0;
+    min-height: min(calc(100svh - 80px), 820px);
+    background: #2a1a12;
+    overflow: hidden;
+}
+.hero-bg { position: absolute; inset: 0; }
+.hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+.hero-inner { position: relative; height: 100%; }
+
+.marcapaginas {
+    position: relative;
+    width: 380px;
+    margin-left: 2%;
+    padding: 70px 34px 96px;
+    background: #7a1f1a;
+    color: #f8efe2;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - 46px), 0 100%);
+    box-shadow: 0 30px 50px rgba(0, 0, 0, .4);
+    background-image: linear-gradient(90deg, rgba(0, 0, 0, .14) 0 6px, transparent 6px calc(100% - 6px), rgba(0, 0, 0, .14) calc(100% - 6px));
+}
+.marcapaginas h1 { color: #fff7ea; font-size: clamp(2.3rem, 3.4vw, 3.1rem); line-height: 1.08; margin: 0 0 18px; }
+.marcapaginas .hero-copy { color: #ecd8c4; font-size: 1rem; margin-bottom: 26px; }
+.marcapaginas .hero-actions { flex-direction: column; align-items: flex-start; gap: 14px; }
+.marca-btn { background: #f8efe2; color: #5c1410; }
+.marca-btn:hover { background: #fff; }
+.marca-link { color: #f8efe2; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.marca-link:hover { color: #fff; }
+
+/* Franja de datos: como la ficha de una biblioteca */
+.quick-info { background: #f8efe2; color: var(--text-main); padding: 0; border-bottom: 1px solid #e2d3bd; }
+.quick-grid { gap: 0; }
+.quick-info .info-item { padding: 22px 20px; border-left: 1px solid #e2d3bd; }
+.quick-info .info-item:first-child { border-left: 0; padding-left: 0; }
+.quick-info small { color: #8a6c55; }
+.quick-info strong { color: #3b1c14; }
+
+@media (max-width: 900px) {
+    .quick-info .info-item { border-left: 0; padding: 14px 0; border-top: 1px solid #e2d3bd; }
+}
+
+@media (max-width: 760px) {
+    .hero { min-height: 0; background: #f8efe2; }
+    .hero-bg { position: relative; display: block; height: 52svh; min-height: 320px; }
+    .marcapaginas { width: auto; margin: -70px 6px 0; padding: 34px 24px 80px; }
+}
